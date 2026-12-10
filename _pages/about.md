@@ -19,6 +19,7 @@ I hold a Master’s degree in Information Technology from the University of Stut
 
 ## News
 
+- **December 2026** — My Software Campus project **ANUBIS: An Agentic Data Debugger for Understanding Behavioral Intent and System Errors in Data Pipelines** was approved for funding by the German Federal Ministry of Research, Technology and Space. It receives about €114,000 and runs from January 2027 to December 2028, with **Snowflake** as industry partner.
 - **2026** — Selected for the **[Software Campus](https://softwarecampus.de/)** IT leadership programme (2026 cohort), leading a research project on data quality in data pipelines with **Snowflake** as industry partner.
 - **2026** — **RAMSeS: Robust and Adaptive Model Selection for Time-Series Anomaly Detection Algorithms** accepted at **IEEE ICDE 2026**.
 
